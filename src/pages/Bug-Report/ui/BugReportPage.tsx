@@ -4,6 +4,7 @@ import { motion } from 'motion/react'
 import { Header } from '@/widgets/Header'
 import { Footer } from '@/widgets/Footer'
 import { StarsBackground } from '@/entities/background'
+import { posthog } from '@/shared/lib/posthog'
 import { Camera, Send, X, AlertCircle, CheckCircle2 } from 'lucide-react'
 
 const easeOutExpo = [0.22, 1, 0.36, 1] as const
@@ -69,6 +70,11 @@ export function BugReportPage() {
             })
 
             if (response.ok) {
+                posthog.capture('bug_report_submit', {
+                    description,
+                    image_count: images.length,
+                    has_email: !!email.trim()
+                })
                 setStatus('success')
                 setDescription('')
                 setEmail('')
