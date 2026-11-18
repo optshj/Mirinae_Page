@@ -1,13 +1,11 @@
 'use client'
 import { FaWindows } from 'react-icons/fa'
-import { useDownloadUrl } from '../lib/useDownloadUrl'
 import { useDeviceOs } from '../lib/useDeviceOs'
 import { Dialog, DialogTrigger } from '@/shared/ui/dialog'
 import { DownloadDescription, PCOnlyDescription } from '@/entities/decription'
 import { posthog } from '@/shared/lib/posthog'
 
 export function DownloadButton() {
-    const downloadUrl = useDownloadUrl()
     const os = useDeviceOs()
     const canInstall = os === 'windows'
     const handleDownload = () => {
@@ -19,8 +17,7 @@ export function DownloadButton() {
         <Dialog>
             <DialogTrigger asChild>
                 <a
-                    href={canInstall ? downloadUrl : undefined}
-                    download={canInstall ? true : undefined}
+                    href={canInstall ? '/download/latest' : undefined}
                     className="bg-brand hover:bg-brand-hover flex cursor-pointer items-center rounded-lg px-4 py-2 text-black transition-all active:scale-95"
                     onClick={handleDownload}
                 >
