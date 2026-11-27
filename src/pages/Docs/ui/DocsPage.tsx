@@ -9,7 +9,7 @@ import { NotificationDescription, TrayAutostartDescription } from '@/entities/de
 import { posthog } from '@/shared/lib/posthog'
 import { HighlightText } from '@/shared/ui/HighlightText'
 import { FeatureExplorer, type Category } from './FeatureExplorer'
-import { FeatureVideo } from './FeatureVideo'
+import { FeatureVideo } from '@/shared/ui/FeatureVideo'
 
 const categories: Category[] = [
     {
