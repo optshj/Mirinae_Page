@@ -63,6 +63,13 @@ const categories: Category[] = [
         title: '화면 구성',
         features: [
             {
+                subTitle: '원하는 자리에 원하는 크기로',
+                title: '창 옮기기·크기 조절',
+                description: '위쪽 빈 곳을 끌면 캘린더를 옮길 수 있어요\n가장자리나 모서리를 끌면 크기를 바꿀 수 있어요',
+                visual: <FeatureVideo src="/demo/창옮기기크기조절.mp4" />,
+                isNew: true
+            },
+            {
                 subTitle: '공간을 더 넓게',
                 title: '캘린더 접기',
                 description: '아이콘 하나로 캘린더를 접어두고\n필요할 때만 펼쳐서 확인하세요',

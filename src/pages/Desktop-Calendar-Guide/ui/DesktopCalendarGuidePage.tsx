@@ -159,7 +159,7 @@ export function DesktopCalendarGuidePage() {
                     <section className="mt-24">
                         <h2 className={h2}>윈도우 달력 위젯으로 쓰기 좋은 기능</h2>
                         <p className={`mt-4 ${body}`}>
-                            바탕화면에 늘 떠 있는 달력은 작업을 가리지 않는 게 중요해요. 미리내는 크기와 투명도, 보여줄 일정을 직접 정할 수 있어요.
+                            바탕화면에 늘 떠 있는 달력은 작업을 가리지 않는 게 중요해요. 미리내는 미니뷰와 투명도, 보여줄 일정을 직접 정할 수 있어요.
                         </p>
                         <div className="mt-10 grid gap-x-8 gap-y-12 sm:grid-cols-2">
                             {features.map((feature) => (
