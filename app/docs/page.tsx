@@ -12,7 +12,7 @@ export const metadata: Metadata = {
         title: '기능 | 미리내',
         description: '바탕화면 캘린더 위젯 미리내의 모든 기능을 소개합니다.',
         url: 'https://www.mirinae.today/docs',
-        siteName: '미리내',
+        siteName: '미리내 캘린더',
         locale: 'ko_KR',
         type: 'website',
         images: [

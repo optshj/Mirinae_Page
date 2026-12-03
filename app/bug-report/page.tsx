@@ -11,7 +11,7 @@ export const metadata: Metadata = {
         title: '문의 및 기능 제안 | 미리내',
         description: '미리내를 사용하며 발견한 버그를 신고하거나, 추가되었으면 하는 기능을 자유롭게 제안해주세요.',
         url: 'https://www.mirinae.today/bug-report',
-        siteName: '미리내',
+        siteName: '미리내 캘린더',
         locale: 'ko_KR',
         type: 'website',
         images: [

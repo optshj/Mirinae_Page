@@ -16,7 +16,7 @@ export const metadata: Metadata = {
         title,
         description,
         url,
-        siteName: '미리내',
+        siteName: '미리내 캘린더',
         locale: 'ko_KR',
         type: 'article',
         images: [
