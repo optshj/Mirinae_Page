@@ -12,8 +12,8 @@ export const metadata: Metadata = {
         canonical: 'https://www.mirinae.today/'
     },
     openGraph: {
-        title: '미리내 | 당신의 하루를 별처럼 빛나게',
-        description: '당신의 하루를 별처럼 빛나게, 미리내와 함께 하세요.',
+        title: '미리내 - 윈도우 바탕화면 캘린더 위젯',
+        description: '윈도우 바탕화면에 달력을 띄워두고 일정을 바로 확인하세요. 구글 캘린더와 자동 동기화되는 무료 바탕화면 캘린더 위젯.',
         url: 'https://www.mirinae.today/',
         siteName: '미리내',
         locale: 'ko_KR',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     twitter: {
         card: 'summary_large_image',
         title: '미리내 - 윈도우 바탕화면 캘린더 위젯',
-        description: '당신의 하루를 별처럼 빛나게, 미리내와 함께 하세요.',
+        description: '윈도우 바탕화면에 달력을 띄워두고 일정을 바로 확인하세요. 구글 캘린더와 자동 동기화되는 무료 바탕화면 캘린더 위젯.',
         images: ['https://www.mirinae.today/ogImage.webp']
     },
     icons: {
